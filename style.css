@@ -1,0 +1,27 @@
+h1, h2, h3 {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  font-size: 60px;
+}
+
+p {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 200;
+  font-size: 30px;
+  color: purple;
+}
+
+a {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+body {
+  padding-left: 20px;
+  background: linear-gradient(200deg, yellow, lime, aqua, pink, pink);
+}
+
+#video {
+  margin-left: 100px;
+}
